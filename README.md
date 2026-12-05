@@ -1,20 +1,53 @@
 # Keyboard and Mouse Emulator (Android Overlay)
 
-Um emulador leve em overlay para Android que adiciona **Mouse virtual, Teclado completo de PC e Controle Xbox (XInput)** direto na tela — ideal para jogos de navegador, cloud gaming (Xbox Cloud, GeForce NOW) e emuladores (Winlator, Mobox).
+A lightweight Android overlay emulator that adds **Virtual Mouse, Full PC Keyboard, and Xbox Controller (XInput)** directly to the screen — ideal for browser games, cloud gaming (Xbox Cloud, GeForce NOW), and emulators (Winlator, Mobox).
 
 ---
 
-## Recursos / Features
+## Features
 
-* **Barra rápida no topo / Quick Top Bar:** Alterne instantaneamente entre `OFF`, `MOUSE`, `KB+MS`, `GAMER` e `XBOX`.
-* **Mouse Virtual completo:** Cursor na tela com botões dedicados para clique esquerdo (`M-ESQ`), clique do meio (`M-MEIO`), clique direito (`M-DIR`) e função `SEGURAR`.
-* **Teclado PC Completo:** Layout QWERTY com teclas de função (`F1`–`F12`), `CTRL`, `ALT`, `WIN`, `SHIFT`, `ESC` e setas direcionais.
-* **Gamepad XInput (Xbox):** Suporte a controle virtual para jogos que exigem analógicos e gatilhos nativos.
+* **Quick Top Bar:** Instantly switch between `OFF`, `MOUSE`, `KB+MS`, `GAMER`, and `XBOX`.
+
+* **Full Virtual Mouse:** On-screen cursor with dedicated buttons for left click (`M-ESQ`), middle click (`M-MEIO`), right click (`M-DIR`), and `HOLD` function.
+
+* **Full PC Keyboard:** QWERTY layout with function keys (`F1`–`F12`), `CTRL`, `ALT`, `WIN`, `SHIFT`, `ESC` and directional arrows.
+
+* **XInput Gamepad (Xbox):** Virtual controller support for games that require native analog sticks and triggers.
 
 ---
 
-## Instalação / Installation
+## Installation
 
-1. Baixe o arquivo `PC_Full_v20.apk` na aba de arquivos (ou em **Releases**).
-2. Instale no Android e conceda a permissão de **Sobrepor a outros apps** (e Acessibilidade/Shizuku, se solicitado).
-3. Use a barra superior para escolher o modo de controle desejado.
+1. Download the `PC_Full_v20.apk` file from the files tab (or from **Releases**).
+
+2. Install it on Android and grant the **Overlay other apps** permission (and Accessibility/Shizuku, if requested).
+
+3. Use the top bar to choose your desired control mode.
+
+# Keyboard and Mouse Emulator (Android Overlay)
+
+A lightweight Android overlay emulator that adds **Virtual Mouse, Full PC Keyboard, and Xbox Controller (XInput)** directly to the screen — ideal for browser games, cloud gaming (Xbox Cloud, GeForce NOW), and emulators (Winlator, Mobox).
+
+---
+
+## Features
+
+* **Quick Top Bar:** Instantly switch between `OFF`, `MOUSE`, `KB+MS`, `GAMER`, and `XBOX`.
+
+* **Full Virtual Mouse:** On-screen cursor with dedicated buttons for left click (`M-ESQ`), middle click (`M-MEIO`), right click (`M-DIR`), and `HOLD` function.
+
+* **Full PC Keyboard:** QWERTY layout with function keys (`F1`–`F12`), `CTRL`, `ALT`, `WIN`, `SHIFT`, `ESC` and directional arrows.
+
+* **XInput Gamepad (Xbox):** Virtual controller support for games that require native analog sticks and triggers.
+
+---
+
+## Installation
+
+1. Download the `PC_Full_v20.apk` file from the files tab (or from **Releases**).
+
+2. Install on Android and grant the **Overlay other apps** permission (and Accessibility/Shizuku, if requested).
+
+3. Use the top bar to choose your desired control mode.
+
+I'm hiring users and contributors for my team, regards from the developer. 
